@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cedar Street Books | Contact</title>
+  <link rel="stylesheet" href="/public/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/home" class="brand">
+        <img src="/public/images/logo.svg" alt="Cedar Street Books logo" class="brand-logo" width="32" height="32">
+        <span class="brand-name">Cedar Street Books</span>
+      </a>
+
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        Menu
+      </button>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/home" class="nav-link">Home</a>
+        <a href="/about" class="nav-link">About</a>
+        <a href="/contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="page-header">
+      <h1>Contact Us</h1>
+      <p>
+        Reach out to check book availability, place a special order, or ask about
+        Thursday evening reading room seating.
+      </p>
+    </section>
+
+    <section class="section-block contact-layout">
+      <div class="contact-details">
+        <h2>Visit or Call</h2>
+        <dl class="detail-list">
+          <dt>Address</dt>
+          <dd>142 Cedar Street, Ground Floor</dd>
+
+          <dt>Phone</dt>
+          <dd>(555) 014-2890</dd>
+
+          <dt>Email</dt>
+          <dd>hello@cedarstreetbooks.example</dd>
+
+          <dt>Order Pickup</dt>
+          <dd>Tuesday &ndash; Sunday during open hours</dd>
+        </dl>
+      </div>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <h2>Send a Message</h2>
+
+        <div class="form-group">
+          <label for="visitor-name">Your Name</label>
+          <input type="text" id="visitor-name" name="name" placeholder="e.g. Priya Sharma" required>
+        </div>
+
+        <div class="form-group">
+          <label for="visitor-email">Email Address</label>
+          <input type="email" id="visitor-email" name="email" placeholder="e.g. priya@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="inquiry-topic">Topic</label>
+          <select id="inquiry-topic" name="topic">
+            <option value="Book availability">Book availability</option>
+            <option value="Special order">Special order</option>
+            <option value="Reading room inquiry">Reading room inquiry</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="visitor-message">Message</label>
+          <textarea id="visitor-message" name="message" rows="4" placeholder="Include the book title or author if you are placing an order." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Cedar Street Books</p>
+      <div class="footer-links">
+        <a href="/home">Home</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/public/js/script.js"></script>
+</body>
+</html>
