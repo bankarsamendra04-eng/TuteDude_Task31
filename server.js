@@ -2,8 +2,8 @@ const http = require('http');
 const fs = require('fs/promises');
 const path = require('path');
 
-const PORT = 3000;
-const HOST = 'localhost';
+const PORT = process.env.PORT || 3000;
+const HOST = '0.0.0.0';
 
 const PAGES_DIR = path.join(__dirname, 'pages');
 const PUBLIC_DIR = path.join(__dirname, 'public');
